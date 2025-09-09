@@ -1,0 +1,32 @@
+{
+	"folders": [
+		{
+			"path": "../../../../MYORMTAGS"
+		},
+		{
+			"path": "../../../../MyBasicCSS"
+		},
+		{
+			"path": "../../../../MyAdvancedCSS"
+		},
+		{
+			"path": "../../../../myselectors"
+		},
+		{
+			"path": "../../../../MyFlexbox"
+		},
+		{
+			"path": "../../../../training"
+		},
+		{
+			"path": "../../../../bicycle"
+		},
+		{
+			"path": "../../../../MyPortfolio"
+		},
+		{
+			"path": "../../../../MyWalkingApp"
+		}
+	],
+	"settings": {}
+}
